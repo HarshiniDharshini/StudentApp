@@ -1,0 +1,13 @@
+﻿@model YourApp.Models.Student
+
+<div class="container mt-5">
+    <h2 class="text-primary">Student Details</h2>
+
+    <div class="card shadow p-3">
+        <p><strong>Name:</strong> @Model.Name</p>
+        <p><strong>Age:</strong> @Model.Age</p>
+        <p><strong>Department:</strong> @Model.Department</p>
+    </div>
+
+    <a asp-action="Index" class="btn btn-secondary mt-3">Back to List</a>
+</div>
